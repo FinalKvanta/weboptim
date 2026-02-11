@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WebOptimizationApp.Tests/WebOptimizationApp.Tests.csproj" />
+  <Project Path="WebOptimizationApp/WebOptimizationApp.csproj" />
+</Solution>
